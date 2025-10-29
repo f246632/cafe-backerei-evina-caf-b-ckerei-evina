@@ -1,0 +1,101 @@
+{
+  "tagline": "Lecker • Gesund • Günstig",
+  "categories": [
+    {
+      "name": "Frühstück & Brötchen",
+      "name_en": "Breakfast & Rolls",
+      "items": [
+        {
+          "name": "Brezelbrötchen belegt",
+          "name_en": "Pretzel Sandwich",
+          "price": "3.50",
+          "description": "Frisches Brezelbrötchen mit verschiedenen Belägen"
+        },
+        {
+          "name": "Käsebrötchen",
+          "name_en": "Cheese Roll",
+          "price": "2.50",
+          "description": "Klassisches Brötchen mit Käse"
+        },
+        {
+          "name": "Schinkenbrötchen",
+          "name_en": "Ham Roll",
+          "price": "2.80",
+          "description": "Frisches Brötchen mit Schinken"
+        },
+        {
+          "name": "Vegetarisches Sandwich",
+          "name_en": "Vegetarian Sandwich",
+          "price": "3.20",
+          "description": "Mit frischem Gemüse und Aufstrichen"
+        }
+      ]
+    },
+    {
+      "name": "Backwaren",
+      "name_en": "Baked Goods",
+      "items": [
+        {
+          "name": "Croissant",
+          "name_en": "Croissant",
+          "price": "1.80",
+          "description": "Butterig und knusprig"
+        },
+        {
+          "name": "Franzbrötchen",
+          "name_en": "Cinnamon Roll",
+          "price": "2.00",
+          "description": "Berliner Spezialität mit Zimt"
+        },
+        {
+          "name": "Rosinenbrot",
+          "name_en": "Raisin Bread",
+          "price": "3.50",
+          "description": "Frisch gebackenes Rosinenbrot"
+        },
+        {
+          "name": "Vollkornbrötchen",
+          "name_en": "Whole Grain Roll",
+          "price": "1.20",
+          "description": "Gesunde Vollkornvariante"
+        }
+      ]
+    },
+    {
+      "name": "Getränke",
+      "name_en": "Beverages",
+      "items": [
+        {
+          "name": "Kaffee",
+          "name_en": "Coffee",
+          "price": "2.00",
+          "description": "Frisch gebrühter Kaffee"
+        },
+        {
+          "name": "Cappuccino",
+          "name_en": "Cappuccino",
+          "price": "2.80",
+          "description": "Mit aufgeschäumter Milch"
+        },
+        {
+          "name": "Espresso",
+          "name_en": "Espresso",
+          "price": "1.80",
+          "description": "Kräftiger italienischer Espresso"
+        },
+        {
+          "name": "Tee",
+          "name_en": "Tea",
+          "price": "1.80",
+          "description": "Verschiedene Teesorten"
+        }
+      ]
+    }
+  ],
+  "opening_hours": {
+    "weekdays": "03:00 - 19:00",
+    "saturday": "03:00 - 19:00",
+    "sunday": "03:00 - 19:00",
+    "note": "Täglich geöffnet - perfekt für Frühaufsteher!"
+  }
+}

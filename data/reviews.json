@@ -1,0 +1,27 @@
+{
+  "google_rating": "2.5/5",
+  "total_reviews": "2",
+  "golocal_rating": "2.5/5",
+  "reviews": [
+    {
+      "author": "Verified Customer",
+      "rating": 2,
+      "text": "They're passing off day olds as fresh, still charging the same price.",
+      "date": "January 2025",
+      "source": "golocal.de"
+    },
+    {
+      "author": "Local Patron",
+      "rating": 3,
+      "text": "Netter Service und tolle Angebote an Backwaren. WiFi and charging outlets available.",
+      "date": "June 2022",
+      "source": "golocal.de"
+    }
+  ],
+  "highlights": [
+    "Nice service and great bakery offerings",
+    "WiFi and charging outlets available",
+    "Early morning opening (3:00 AM)",
+    "Affordable prices - Pretzel sandwiches at €3.50"
+  ]
+}
